@@ -1,0 +1,24 @@
+# --- DGAS GITIGNORE ---
+
+# Ignorar lixo do sistema
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ignorar Ambientes Virtuais
+venv/
+env/
+.env
+
+# IGNORAR DADOS GIGANTES (CRÍTICO)
+raw_musdb18/
+dataset_tensors/
+dataset_v4_sparse/
+
+# Ignorar Resultados e Checkpoints pesados
+results/
+checkpoints/
+
+# Ignorar ficheiros zip de upload
+*.zip
+*.tar.gz
